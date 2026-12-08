@@ -6,130 +6,80 @@
   <meta name="description" content="A practical first primer on Brazilian Jiu-Jitsu sparring for Kellogg Martial Arts Club members.">
   <title>Kellogg Martial Arts Club — First BJJ Roll</title>
   <style>
-    :root { --ink:#17262e; --paper:#fbf8f1; --navy:#0a2d3d; --gold:#f3bd48; --teal:#2c766d; --muted:#e7e3d8; --red:#a23d35; }
+    :root { --white:#fff; --paper:#f5f7fb; --blue:#184d9b; --blue-light:#dceaff; --ink:#10141c; --muted:#596273; --purple:#7043a4; --brown:#6b3d29; --black:#111216; --line:#d9dfeb; }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
-    body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height:1.55; }
-    header { background:var(--navy); color:#fff; padding:18px clamp(20px,5vw,76px) 72px; }
-    nav { display:flex; justify-content:space-between; align-items:center; gap:18px; font-size:.92rem; }
-    .brand { font-weight:800; letter-spacing:.02em; text-decoration:none; color:#fff; }
-    .navlink { color:#fff; text-decoration:none; border-bottom:2px solid var(--gold); padding-bottom:2px; }
-    .hero { max-width:920px; margin:70px auto 0; }
-    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.13em; font-weight:800; font-size:.8rem; }
-    h1 { font-family:Georgia, "Times New Roman", serif; font-size:clamp(2.5rem,7vw,5.25rem); line-height:.98; margin:.3rem 0 1.1rem; max-width:800px; }
-    .lede { max-width:670px; font-size:clamp(1.05rem,2vw,1.3rem); color:#d8e3e4; }
-    main { max-width:1120px; margin:auto; padding:0 clamp(20px,5vw,76px) 70px; }
-    .start { background:var(--gold); padding:28px; margin-top:-35px; position:relative; box-shadow:8px 8px 0 #173b4c; }
-    .start strong { display:block; font-size:1.08rem; margin-bottom:7px; }
-    section { padding-top:64px; }
-    h2 { font-family:Georgia, "Times New Roman", serif; font-size:clamp(1.8rem,4vw,2.8rem); line-height:1.08; margin:0 0 18px; }
-    h3 { margin:0 0 9px; font-size:1.2rem; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.55; }
+    header { color:var(--white); background:linear-gradient(135deg,#0a0b0e 0%,#111827 42%,var(--blue) 100%); padding:18px clamp(20px,5vw,76px) 82px; position:relative; overflow:hidden; }
+    header::after { content:""; position:absolute; left:0; right:0; bottom:0; height:13px; background:linear-gradient(90deg,var(--blue) 0 25%,var(--purple) 25% 50%,var(--brown) 50% 75%,var(--black) 75%); }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:18px; position:relative; z-index:1; font-size:.92rem; }
+    .brand { color:var(--white); font-weight:900; letter-spacing:.03em; text-decoration:none; }
+    .navlink { color:var(--white); text-decoration:none; border-bottom:2px solid #77a8f6; padding-bottom:2px; }
+    .hero { max-width:930px; margin:74px auto 0; position:relative; z-index:1; }
+    .eyebrow { color:#a9c8ff; text-transform:uppercase; letter-spacing:.14em; font-weight:850; font-size:.78rem; }
+    h1,h2 { font-family:Georgia,"Times New Roman",serif; }
+    h1 { font-size:clamp(2.55rem,7vw,5.35rem); line-height:.96; margin:.34rem 0 1.05rem; max-width:800px; }
+    .lede { max-width:680px; color:#dce8ff; font-size:clamp(1.05rem,2vw,1.3rem); }
+    main { max-width:1120px; margin:auto; padding:0 clamp(20px,5vw,76px) 78px; }
+    .start { background:var(--white); color:var(--ink); padding:28px; margin-top:-34px; position:relative; border-left:8px solid var(--blue); box-shadow:8px 8px 0 var(--black); }
+    .start strong { color:var(--blue); display:block; font-size:1.06rem; margin-bottom:6px; }
+    section { padding-top:65px; }
+    h2 { font-size:clamp(1.85rem,4vw,2.85rem); line-height:1.06; margin:0 0 18px; }
+    h2::after { content:""; display:block; width:92px; height:6px; margin-top:12px; background:linear-gradient(90deg,var(--blue) 0 25%,var(--purple) 25% 50%,var(--brown) 50% 75%,var(--black) 75%); }
+    h3 { margin:0 0 9px; font-size:1.16rem; }
     p { max-width:760px; }
     .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
-    .card { background:#fff; padding:24px; border-top:7px solid var(--teal); box-shadow:0 2px 0 rgba(23,38,46,.12); }
-    .card:nth-child(2) { border-color:var(--gold); } .card:nth-child(3) { border-color:var(--red); }
-    .number { color:var(--teal); font-size:.8rem; font-weight:800; letter-spacing:.1em; }
-    .rule { border-left:5px solid var(--red); padding:18px 22px; background:#fff1ec; max-width:780px; font-weight:600; }
-    details { background:#fff; border:1px solid #d8d1c0; margin:10px 0; max-width:800px; }
-    summary { cursor:pointer; padding:17px 20px; font-weight:800; } details p { padding:0 20px 17px; margin:0; }
+    .card { background:var(--white); padding:24px; border-top:7px solid var(--blue); box-shadow:0 2px 0 rgba(16,20,28,.13); }
+    .card:nth-child(2) { border-color:var(--purple); } .card:nth-child(3) { border-color:var(--brown); }
+    .number { color:var(--blue); font-size:.78rem; font-weight:900; letter-spacing:.1em; }
+    .club-info { background:var(--blue-light); border:1px solid #b8d1ff; padding:28px; position:relative; overflow:hidden; }
+    .club-info::after { content:""; position:absolute; right:-10px; top:0; bottom:0; width:13px; background:linear-gradient(var(--blue) 0 25%,var(--purple) 25% 50%,var(--brown) 50% 75%,var(--black) 75%); }
+    .club-info h2 { color:var(--blue); }.club-info h2::after { display:none; }.club-info p { margin:.5rem 25px .4rem 0; font-size:1.08rem; }
+    .rule { border-left:6px solid var(--black); padding:18px 22px; background:#edf2fa; max-width:780px; font-weight:650; }
+    details { background:var(--white); border:1px solid var(--line); margin:10px 0; max-width:800px; }
+    summary { cursor:pointer; padding:17px 20px; font-weight:850; } details p { padding:0 20px 17px; margin:0; }
     .flow { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; counter-reset:step; max-width:850px; }
-    .step { background:var(--navy); color:#fff; padding:22px; min-height:145px; }
-    .step::before { counter-increment:step; content:"0" counter(step); display:block; color:var(--gold); font-weight:900; font-size:1.25rem; margin-bottom:20px; }
-    .step strong { display:block; font-size:1.1rem; }
+    .step { background:var(--black); color:var(--white); padding:22px; min-height:145px; border-bottom:6px solid var(--blue); }.step:nth-child(2){border-color:var(--purple)}.step:nth-child(3){border-color:var(--brown)}
+    .step::before { counter-increment:step; content:"0" counter(step); display:block; color:#8eb8ff; font-weight:900; font-size:1.22rem; margin-bottom:20px; }.step strong { display:block; font-size:1.1rem; }
     ul { max-width:750px; padding-left:22px; } li { margin:9px 0; }
-    footer { background:var(--ink); color:#dce6e7; padding:35px clamp(20px,5vw,76px); font-size:.95rem; }
-    footer p { margin:0; } .small { font-size:.9rem; color:#607078; }
-    @media (max-width:700px) { header { padding-bottom:58px; } .hero { margin-top:45px; } .grid,.flow { grid-template-columns:1fr; } .start { padding:23px; } nav { align-items:flex-start; flex-direction:column; gap:8px; } }
-    @media print { header { padding:25px; } .start { margin-top:0; box-shadow:none; } .card,.step,details { break-inside:avoid; } }
+    .small { font-size:.92rem; color:var(--muted); }
+    .roll-scene { width:min(100%,660px); height:128px; margin:30px 0 6px; overflow:hidden; position:relative; border-bottom:4px solid var(--black); background:linear-gradient(135deg,#fff 0 55%,#e9f1ff 55%); }
+    .roll-scene::before { content:"POSITION → OPENING → CONTROL"; position:absolute; top:14px; left:18px; color:#73819a; font-size:.7rem; font-weight:850; letter-spacing:.13em; }
+    .mat { position:absolute; bottom:0; left:0; right:0; height:30px; background:repeating-linear-gradient(135deg,var(--blue) 0 12px,#fff 12px 24px,var(--purple) 24px 36px,#fff 36px 48px,var(--brown) 48px 60px,#fff 60px 72px,var(--black) 72px 84px,#fff 84px 96px); opacity:.92; }
+    .grappler { position:absolute; width:54px; height:54px; border:7px solid var(--ink); border-radius:50%; bottom:23px; transform-origin:50% 100%; }.grappler::before,.grappler::after { content:""; position:absolute; height:7px; background:currentColor; border-radius:9px; transform-origin:left center; }.grappler::before { width:47px; left:37px; top:30px; transform:rotate(20deg); }.grappler::after { width:42px; left:31px; top:48px; transform:rotate(78deg); }
+    .grappler.one { color:var(--blue); left:19%; }.grappler.two { color:var(--purple); left:56%; bottom:27px; transform:rotate(13deg); }.grappler.two::before { transform:rotate(150deg); }.grappler.two::after { transform:rotate(101deg); }
+    .roll-scene.is-visible .one { animation:drive 2.7s cubic-bezier(.45,0,.25,1) infinite; }.roll-scene.is-visible .two { animation:recover 2.7s cubic-bezier(.45,0,.25,1) infinite; }
+    @keyframes drive { 0%,12%{transform:translate(0,0) rotate(0)} 48%,68%{transform:translate(150px,-13px) rotate(22deg)} 100%{transform:translate(0,0) rotate(0)} }
+    @keyframes recover { 0%,12%{transform:translate(0,0) rotate(13deg)} 48%,68%{transform:translate(-82px,18px) rotate(-38deg)} 100%{transform:translate(0,0) rotate(13deg)} }
+    footer { background:var(--black); color:#dfe7f4; padding:38px clamp(20px,5vw,76px); font-size:.95rem; border-top:12px solid transparent; border-image:linear-gradient(90deg,var(--blue),var(--purple),var(--brown),var(--black)) 1; } footer p { margin:0; }
+    @media (max-width:700px) { header{padding-bottom:64px}.hero{margin-top:45px}.grid,.flow{grid-template-columns:1fr}.start{padding:23px}.club-info{padding:22px}.roll-scene{height:112px}nav{align-items:flex-start;flex-direction:column;gap:8px} }
+    @media (prefers-reduced-motion:reduce) { html{scroll-behavior:auto}.roll-scene.is-visible .one,.roll-scene.is-visible .two{animation:none} }
+    @media print { header{padding:25px}.start{margin-top:0;box-shadow:none}.card,.step,details{break-inside:avoid}.roll-scene{display:none} }
   </style>
 </head>
 <body>
   <header>
-    <nav aria-label="Primary">
-      <a class="brand" href="#top">KELLOGG MARTIAL ARTS CLUB</a>
-      <a class="navlink" href="#etiquette">First-roll checklist ↓</a>
-    </nav>
-    <div class="hero" id="top">
-      <div class="eyebrow">A new-student primer</div>
-      <h1>What is the point of BJJ sparring?</h1>
-      <p class="lede">A first look at how rolling works, what you are trying to do, and how to be the training partner people want to work with again.</p>
-    </div>
+    <nav aria-label="Primary"><a class="brand" href="#top">KELLOGG MARTIAL ARTS CLUB</a><a class="navlink" href="#etiquette">First-roll checklist ↓</a></nav>
+    <div class="hero" id="top"><div class="eyebrow">A new-student primer</div><h1>What is the point of BJJ sparring?</h1><p class="lede">A first look at how rolling works, what you are trying to do, and how to be the training partner people want to work with again.</p></div>
   </header>
   <main>
     <aside class="start"><strong>The short answer</strong>In Brazilian Jiu-Jitsu, sparring is practice with real resistance. You try to improve position and create a legal submission; your partner is doing the same. The point is to learn, not to win practice.</aside>
-
-    <section>
-      <h2>BJJ in a minute.</h2>
-      <p>Brazilian Jiu-Jitsu is a grappling sport. You use position, leverage, and technique to control another person. Much of the work happens on the ground, though rounds may start standing. You will learn to escape bad positions, hold better ones, and apply controlled chokes and joint locks.</p>
-      <p>A roll is the sparring portion: two people try those ideas against a resisting partner. It should be challenging. It is not a street fight or a toughness contest.</p>
-    </section>
-
-    <section id="etiquette">
-      <h2>First-roll checklist.</h2>
-      <div class="grid">
-        <article class="card"><h3>Before class</h3><ul><li>Trim fingernails and toenails.</li><li>Arrive clean; wash your gear.</li><li>Cover cuts and tell the instructor about injuries.</li></ul></article>
-        <article class="card"><h3>On the mat</h3><ul><li>Use footwear off the mat—especially in the bathroom.</li><li>Tap early, release immediately.</li><li>Communicate: new, injured, tired, or unsure are all useful things to say.</li></ul></article>
-        <article class="card"><h3>After the round</h3><ul><li>Thank your partner.</li><li>Ask one short question if you want feedback.</li><li>Clean up and come back. Consistency matters more than any one round.</li></ul></article>
-      </div>
-    </section>
-
-    <section>
-      <h2>What to wear and bring for BJJ class with KMAC.</h2>
-      <div class="grid">
-        <article class="card"><h3>Wear athletic basics</h3><p>Wear a clean, fitted rash guard or athletic T-shirt with grappling shorts or athletic shorts—nothing with pockets, zippers, or hard hardware. Spats are fine under shorts. Training is barefoot.</p></article>
-        <article class="card"><h3>Bring the useful stuff</h3><p>Bring a mouthguard, water, and shoes for getting to and from the mats. Most people use slides or flip-flops. KMAC has mats.</p></article>
-        <article class="card"><h3>Leave jewelry off</h3><p>Remove rings, watches, necklaces, earrings, and anything sharp or snag-prone before stepping on the mat. Keep footwear for walking off the mat.</p></article>
-      </div>
-    </section>
-
-    <section>
-      <h2>What a typical class looks like.</h2>
-      <div class="grid">
-        <article class="card"><div class="number">01 — WARM-UP</div><h3>Move like BJJ</h3><p>A short warm-up built around movements you will use on the mat: shrimping, bridges, technical stand-ups, rolls, and more.</p></article>
-        <article class="card"><div class="number">02 — LEARN & DRILL</div><h3>Practice a technique</h3><p>The instructor shows a move. You and a partner repeat it with low resistance, switch roles, and get feedback. A class may cover a few related moves or variations.</p></article>
-        <article class="card"><div class="number">03 — SPAR</div><h3>Test it safely</h3><p><strong>Positional sparring</strong> starts from one position with a narrow goal, then resets when someone escapes, scores, or submits. <strong>Open mat</strong> is freer rolling: choose a partner and work from any legal position.</p></article>
-      </div>
-    </section>
-
-    <section>
-      <h2>BJJ compared with other martial arts.</h2>
-      <p>Most people come to BJJ to get better at BJJ—not generic fighting or MMA. Classes and academies differ, but a typical BJJ roll has no striking, kicking, biting, eye gouging, or other dangerous actions. Striking and MMA are different classes with different goals and safety practices.</p>
-      <p>Competition rules vary by event, age, belt level, and whether you are training in the gi or no-gi. The International Brazilian Jiu-Jitsu Federation (IBJJF) rules are a common reference point, but your instructor’s rules for the room always apply.</p>
-      <div class="rule">Ask before you try something you have just seen online. “Legal in a tournament” is not the same as “appropriate for this partner, class, or experience level.”</div>
-    </section>
-
-    <section>
-      <h2>How a round can end.</h2>
-      <div class="grid">
-        <article class="card"><div class="number">01 — SUBMISSION</div><h3>Tap and reset</h3><p>A legal submission ends a competition match. In training, apply control gradually; your partner taps; release immediately; then reset. A tap is good judgment, not failure.</p></article>
-        <article class="card"><div class="number">02 — POINTS</div><h3>Better positions score</h3><p>If no one submits, competitions award points for establishing and controlling advantageous positions. Exact criteria and timing rules are specific—do not self-referee from a graphic.</p></article>
-        <article class="card"><div class="number">03 — THE CLOCK</div><h3>Training has its own goal</h3><p>A class round may be open sparring, positional sparring, or a focused drill. Your instructor may call a reset after an escape, a score, or a submission.</p></article>
-      </div>
-    </section>
-
-    <section>
-      <h2>The usual problem-solving sequence.</h2>
-      <div class="flow">
-        <div class="step"><strong>Improve your position</strong>Escape bad positions, stabilize a good one, pass guard, sweep, mount, or take the back.</div>
-        <div class="step"><strong>Make an opening</strong>Use pressure, grips, movement, and feints to make your partner defend.</div>
-        <div class="step"><strong>Finish—or learn</strong>Connect a controlled submission, or find out what breaks in your plan and try again.</div>
-      </div>
-      <p class="small">This is a helpful default, not a law. A round may be about one position, one escape, a new guard, or deliberately testing an idea that does not maximize points.</p>
-    </section>
-
-    <section>
-      <h2>Safety beats the tap.</h2>
-      <p>Good BJJ requires real resistance and intentional technique. It does <em>not</em> require injuring a training partner. Secure a submission with control, give your partner a real chance to tap, and release as soon as they do. If someone is panicking, stubborn, confused, or at risk, choose their safety over proving that you had it.</p>
-      <details><summary>What should I do if I am caught?</summary><p>Tap early and clearly—on your partner, yourself, or the mat—and say “tap” if needed. Do not wait for pain or try to tough out a joint lock or choke. Your job is to protect yourself too.</p></details>
-      <details><summary>What should I do if I am new?</summary><p>Tell your partner you are new, ask them to keep the pace technical, and ask questions after the round. Experienced partners should help you work, not turn you into a demo.</p></details>
-      <details><summary>How hard should I go?</summary><p>Match the partner and purpose. Competitive athletes may train intensely; someone preparing for work tomorrow may want a measured round. Agree on the pace when it is unclear.</p></details>
-    </section>
-
-    <section>
-      <h2>What this page is—and is not.</h2>
-      <p>This is an orientation, not a complete rules manual or medical/safety guide. Club instructors set the standard for training. For current competition details, use the official rulebook for the specific event and division.</p>
-    </section>
+    <section class="club-info" aria-label="KMAC class information"><h2>KMAC class info</h2><p><strong>Wednesdays at 2:15 PM</strong> at Henry Crown.</p><p>Classes alternate by week, so check <strong>#martial_arts_club</strong> and CampusGroups for that week’s details.</p></section>
+    <section><h2>BJJ in a minute.</h2><p>Brazilian Jiu-Jitsu is a grappling sport. You use position, leverage, and technique to control another person. Much of the work happens on the ground, though rounds may start standing. You will learn to escape bad positions, hold better ones, and apply controlled chokes and joint locks.</p><p>A roll is the sparring portion: two people try those ideas against a resisting partner. It should be challenging. It is not a street fight or a toughness contest.</p><div class="roll-scene" aria-label="An abstract animation of two grapplers changing position"><div class="grappler one"></div><div class="grappler two"></div><div class="mat"></div></div></section>
+    <section id="etiquette"><h2>First-roll checklist.</h2><div class="grid"><article class="card"><h3>Before class</h3><ul><li>Trim fingernails and toenails.</li><li>Arrive clean; wash your gear.</li><li>Cover cuts and tell the instructor about injuries.</li></ul></article><article class="card"><h3>On the mat</h3><ul><li>Use footwear off the mat—especially in the bathroom.</li><li>Tap early, release immediately.</li><li>Communicate: new, injured, tired, or unsure are all useful things to say.</li></ul></article><article class="card"><h3>After the round</h3><ul><li>Thank your partner.</li><li>Ask one short question if you want feedback.</li><li>Clean up and come back. Consistency matters more than any one round.</li></ul></article></div></section>
+    <section><h2>What to wear and bring for BJJ class with KMAC.</h2><div class="grid"><article class="card"><h3>Wear athletic basics</h3><p>Wear a clean, fitted rash guard or athletic T-shirt with grappling shorts or athletic shorts—nothing with pockets, zippers, or hard hardware. Spats are fine under shorts. Training is barefoot.</p></article><article class="card"><h3>Bring the useful stuff</h3><p>Bring a mouthguard, water, and shoes for getting to and from the mats. Most people use slides or flip-flops. KMAC has mats.</p></article><article class="card"><h3>Leave jewelry off</h3><p>Remove rings, watches, necklaces, earrings, and anything sharp or snag-prone before stepping on the mat. Keep footwear for walking off the mat.</p></article></div></section>
+    <section><h2>What a typical class looks like.</h2><div class="grid"><article class="card"><div class="number">01 — WARM-UP</div><h3>Move like BJJ</h3><p>A short warm-up built around movements you will use on the mat: shrimping, bridges, technical stand-ups, rolls, and more.</p></article><article class="card"><div class="number">02 — LEARN & DRILL</div><h3>Practice a technique</h3><p>The instructor shows a move. You and a partner repeat it with low resistance, switch roles, and get feedback. A class may cover a few related moves or variations.</p></article><article class="card"><div class="number">03 — SPAR</div><h3>Test it safely</h3><p><strong>Positional sparring</strong> starts from one position with a narrow goal, then resets when someone escapes, scores, or submits. <strong>Open mat</strong> is freer rolling: choose a partner and work from any legal position.</p></article></div><div class="roll-scene" aria-label="An abstract animation of two grapplers changing position"><div class="grappler one"></div><div class="grappler two"></div><div class="mat"></div></div></section>
+    <section><h2>BJJ compared with other martial arts.</h2><p>Most people come to BJJ to get better at BJJ—not generic fighting or MMA. Classes and academies differ, but a typical BJJ roll has no striking, kicking, biting, eye gouging, or other dangerous actions. Striking and MMA are different classes with different goals and safety practices.</p><p>Competition rules vary by event, age, belt level, and whether you are training in the gi or no-gi. The International Brazilian Jiu-Jitsu Federation (IBJJF) rules are a common reference point, but your instructor’s rules for the room always apply.</p><div class="rule">Ask before you try something you have just seen online. “Legal in a tournament” is not the same as “appropriate for this partner, class, or experience level.”</div></section>
+    <section><h2>How a round can end.</h2><div class="grid"><article class="card"><div class="number">01 — SUBMISSION</div><h3>Tap and reset</h3><p>A legal submission ends a competition match. In training, apply control gradually; your partner taps; release immediately; then reset. A tap is good judgment, not failure.</p></article><article class="card"><div class="number">02 — POINTS</div><h3>Better positions score</h3><p>If no one submits, competitions award points for establishing and controlling advantageous positions. Exact criteria and timing rules are specific—do not self-referee from a graphic.</p></article><article class="card"><div class="number">03 — THE CLOCK</div><h3>Training has its own goal</h3><p>A class round may be open sparring, positional sparring, or a focused drill. Your instructor may call a reset after an escape, a score, or a submission.</p></article></div></section>
+    <section><h2>The usual problem-solving sequence.</h2><div class="flow"><div class="step"><strong>Improve your position</strong>Escape bad positions, stabilize a good one, pass guard, sweep, mount, or take the back.</div><div class="step"><strong>Make an opening</strong>Use pressure, grips, movement, and feints to make your partner defend.</div><div class="step"><strong>Finish—or learn</strong>Connect a controlled submission, or find out what breaks in your plan and try again.</div></div><p class="small">This is a helpful default, not a law. A round may be about one position, one escape, a new guard, or deliberately testing an idea that does not maximize points.</p></section>
+    <section><h2>Safety beats the tap.</h2><p>Good BJJ requires real resistance and intentional technique. It does <em>not</em> require injuring a training partner. Secure a submission with control, give your partner a real chance to tap, and release as soon as they do. If someone is panicking, stubborn, confused, or at risk, choose their safety over proving that you had it.</p><details><summary>What should I do if I am caught?</summary><p>Tap early and clearly—on your partner, yourself, or the mat—and say “tap” if needed. Do not wait for pain or try to tough out a joint lock or choke. Your job is to protect yourself too.</p></details><details><summary>What should I do if I am new?</summary><p>Tell your partner you are new, ask them to keep the pace technical, and ask questions after the round. Experienced partners should help you work, not turn you into a demo.</p></details><details><summary>How hard should I go?</summary><p>Match the partner and purpose. Competitive athletes may train intensely; someone preparing for work tomorrow may want a measured round. Agree on the pace when it is unclear.</p></details></section>
+    <section><h2>What this page is—and is not.</h2><p>This is an orientation, not a complete rules manual or medical/safety guide. Club instructors set the standard for training. For current competition details, use the official rulebook for the specific event and division.</p></section>
   </main>
   <footer><p><strong>Kellogg Martial Arts Club</strong> · Built as a friendly starting point for new BJJ students.</p></footer>
+  <script>
+    const scenes = document.querySelectorAll('.roll-scene');
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('is-visible'); }), { threshold: .35 });
+    scenes.forEach(scene => observer.observe(scene));
+  </script>
 </body>
 </html>
