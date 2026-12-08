@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical first primer on Brazilian Jiu-Jitsu sparring for Kellogg Martial Arts Club members.">
+  <title>Kellogg Martial Arts Club — First BJJ Roll</title>
+  <style>
+    :root { --ink:#17262e; --paper:#fbf8f1; --navy:#0a2d3d; --gold:#f3bd48; --teal:#2c766d; --muted:#e7e3d8; --red:#a23d35; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height:1.55; }
+    header { background:var(--navy); color:#fff; padding:18px clamp(20px,5vw,76px) 72px; }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:18px; font-size:.92rem; }
+    .brand { font-weight:800; letter-spacing:.02em; text-decoration:none; color:#fff; }
+    .navlink { color:#fff; text-decoration:none; border-bottom:2px solid var(--gold); padding-bottom:2px; }
+    .hero { max-width:920px; margin:70px auto 0; }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.13em; font-weight:800; font-size:.8rem; }
+    h1 { font-family:Georgia, "Times New Roman", serif; font-size:clamp(2.5rem,7vw,5.25rem); line-height:.98; margin:.3rem 0 1.1rem; max-width:800px; }
+    .lede { max-width:670px; font-size:clamp(1.05rem,2vw,1.3rem); color:#d8e3e4; }
+    main { max-width:1120px; margin:auto; padding:0 clamp(20px,5vw,76px) 70px; }
+    .start { background:var(--gold); padding:28px; margin-top:-35px; position:relative; box-shadow:8px 8px 0 #173b4c; }
+    .start strong { display:block; font-size:1.08rem; margin-bottom:7px; }
+    section { padding-top:64px; }
+    h2 { font-family:Georgia, "Times New Roman", serif; font-size:clamp(1.8rem,4vw,2.8rem); line-height:1.08; margin:0 0 18px; }
+    h3 { margin:0 0 9px; font-size:1.2rem; }
+    p { max-width:760px; }
+    .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+    .card { background:#fff; padding:24px; border-top:7px solid var(--teal); box-shadow:0 2px 0 rgba(23,38,46,.12); }
+    .card:nth-child(2) { border-color:var(--gold); } .card:nth-child(3) { border-color:var(--red); }
+    .number { color:var(--teal); font-size:.8rem; font-weight:800; letter-spacing:.1em; }
+    .rule { border-left:5px solid var(--red); padding:18px 22px; background:#fff1ec; max-width:780px; font-weight:600; }
+    details { background:#fff; border:1px solid #d8d1c0; margin:10px 0; max-width:800px; }
+    summary { cursor:pointer; padding:17px 20px; font-weight:800; } details p { padding:0 20px 17px; margin:0; }
+    .flow { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; counter-reset:step; max-width:850px; }
+    .step { background:var(--navy); color:#fff; padding:22px; min-height:145px; }
+    .step::before { counter-increment:step; content:"0" counter(step); display:block; color:var(--gold); font-weight:900; font-size:1.25rem; margin-bottom:20px; }
+    .step strong { display:block; font-size:1.1rem; }
+    ul { max-width:750px; padding-left:22px; } li { margin:9px 0; }
+    footer { background:var(--ink); color:#dce6e7; padding:35px clamp(20px,5vw,76px); font-size:.95rem; }
+    footer p { margin:0; } .small { font-size:.9rem; color:#607078; }
+    @media (max-width:700px) { header { padding-bottom:58px; } .hero { margin-top:45px; } .grid,.flow { grid-template-columns:1fr; } .start { padding:23px; } nav { align-items:flex-start; flex-direction:column; gap:8px; } }
+    @media print { header { padding:25px; } .start { margin-top:0; box-shadow:none; } .card,.step,details { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary">
+      <a class="brand" href="#top">KELLOGG MARTIAL ARTS CLUB</a>
+      <a class="navlink" href="#etiquette">First-roll checklist ↓</a>
+    </nav>
+    <div class="hero" id="top">
+      <div class="eyebrow">A new-student primer</div>
+      <h1>What is the point of BJJ sparring?</h1>
+      <p class="lede">A first look at how rolling works, what you are trying to do, and how to be the training partner people want to work with again.</p>
+    </div>
+  </header>
+  <main>
+    <aside class="start"><strong>The short answer</strong>In Brazilian Jiu-Jitsu, sparring is a cooperative way to practice solving a grappling problem under resistance. You try to improve position and create a legal submission; your partner does the same. The point is to learn, not to “win practice.”</aside>
+
+    <section>
+      <h2>You are training BJJ.</h2>
+      <p>Most people attend a BJJ class to get better at BJJ—not generic fighting or MMA. Classes and academies differ, but a typical BJJ roll uses a BJJ ruleset: no striking, kicking, biting, eye gouging, or other dangerous actions. If you want to train striking or MMA, that is a different class with different goals and safety practices.</p>
+      <p>Competition rules vary by event, age, belt level, and whether you are training in the gi or no-gi. The International Brazilian Jiu-Jitsu Federation (IBJJF) rules are a common reference point, but your instructor’s rules for the room always apply.</p>
+      <div class="rule">Ask before you try something you have just seen online. “Legal in a tournament” is not the same as “appropriate for this partner, class, or experience level.”</div>
+    </section>
+
+    <section>
+      <h2>How a round can end.</h2>
+      <div class="grid">
+        <article class="card"><div class="number">01 — SUBMISSION</div><h3>Tap and reset</h3><p>A legal submission ends a competition match. In training, apply control gradually; your partner taps; release immediately; then reset. A tap is good judgment, not failure.</p></article>
+        <article class="card"><div class="number">02 — POINTS</div><h3>Better positions score</h3><p>If no one submits, competitions award points for establishing and controlling advantageous positions. Exact criteria and timing rules are specific—do not self-referee from a graphic.</p></article>
+        <article class="card"><div class="number">03 — THE CLOCK</div><h3>Training has its own goal</h3><p>A class round may be open sparring, positional sparring, or a focused drill. Your instructor may call a reset after an escape, a score, or a submission.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>The usual problem-solving sequence.</h2>
+      <div class="flow">
+        <div class="step"><strong>Improve your position</strong>Escape bad positions, stabilize a good one, pass guard, sweep, mount, or take the back.</div>
+        <div class="step"><strong>Make an opening</strong>Use pressure, grips, movement, and feints to make your partner defend.</div>
+        <div class="step"><strong>Finish—or learn</strong>Connect a controlled submission, or find out what breaks in your plan and try again.</div>
+      </div>
+      <p class="small">This is a helpful default, not a law. A round may be about one position, one escape, a new guard, or deliberately testing an idea that does not maximize points.</p>
+    </section>
+
+    <section>
+      <h2>Safety beats the tap.</h2>
+      <p>Good BJJ requires real resistance and intentional technique. It does <em>not</em> require injuring a training partner. Secure a submission with control, give your partner a real chance to tap, and release as soon as they do. If someone is panicking, stubborn, confused, or at risk, choose their safety over proving that you had it.</p>
+      <details><summary>What should I do if I am caught?</summary><p>Tap early and clearly—on your partner, yourself, or the mat—and say “tap” if needed. Do not wait for pain or try to tough out a joint lock or choke. Your job is to protect yourself too.</p></details>
+      <details><summary>What should I do if I am new?</summary><p>Tell your partner you are new, ask them to keep the pace technical, and ask questions after the round. Experienced partners should help you work, not turn you into a demo.</p></details>
+      <details><summary>How hard should I go?</summary><p>Match the partner and purpose. Competitive athletes may train intensely; someone preparing for work tomorrow may want a measured round. Agree on the pace when it is unclear.</p></details>
+    </section>
+
+    <section id="etiquette">
+      <h2>First-roll checklist.</h2>
+      <div class="grid">
+        <article class="card"><h3>Before class</h3><ul><li>Trim fingernails and toenails.</li><li>Arrive clean; wash your gear.</li><li>Cover cuts and tell the instructor about injuries.</li></ul></article>
+        <article class="card"><h3>On the mat</h3><ul><li>Use footwear off the mat—especially in the bathroom.</li><li>Tap early, release immediately.</li><li>Communicate: new, injured, tired, or unsure are all useful things to say.</li></ul></article>
+        <article class="card"><h3>After the round</h3><ul><li>Thank your partner.</li><li>Ask one short question if you want feedback.</li><li>Clean up and come back. Consistency matters more than any one round.</li></ul></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>What this page is—and is not.</h2>
+      <p>This is an orientation, not a complete rules manual or medical/safety guide. Club instructors set the standard for training. For current competition details, use the official rulebook for the specific event and division.</p>
+    </section>
+  </main>
+  <footer><p><strong>Kellogg Martial Arts Club</strong> · Built as a friendly starting point for new BJJ students.</p></footer>
+</body>
+</html>
